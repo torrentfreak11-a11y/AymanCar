@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="emergency_label">للطوارئ</string>
+    <string name="emergency_name_ar" translatable="false"></string>
+    <string name="emergency_name_en" translatable="false"></string>
+    <string name="emergency_iqama" translatable="false"></string>
+    <string-array name="emergency_contacts" translatable="false" />
+</resources>

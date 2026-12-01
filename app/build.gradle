@@ -1,0 +1,54 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.ayman.carhome'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId 'com.ayman.carhome'
+        minSdk 26
+        targetSdk 34
+        versionCode 23
+        versionName '3.4'
+    }
+
+    buildFeatures {
+        buildConfig true
+        aidl true
+    }
+
+    // "personal" = Ayman's own car (its files live in src/personal and are not published).
+    // "standard" = the public edition anyone can install and set up in Settings.
+    flavorDimensions 'edition'
+    productFlavors {
+        personal {
+            dimension 'edition'
+            applicationId 'com.ayman.carhome'
+            buildConfigField 'boolean', 'PUBLIC_EDITION', 'false'
+        }
+        standard {
+            dimension 'edition'
+            applicationId 'app.drivedash'
+            buildConfigField 'boolean', 'PUBLIC_EDITION', 'true'
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+
+dependencies {
+    implementation 'dev.rikka.shizuku:api:13.1.5'
+    implementation 'dev.rikka.shizuku:provider:13.1.5'
+}

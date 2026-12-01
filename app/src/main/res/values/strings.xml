@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="screen_lock_permission">قفل الشاشة من مفتاح الحياة</string>
+    <string name="screen_lock_description">السماح لـ AymanCar بقفل الشاشة عند الضغط على مفتاح الحياة. يظل الإذن مفعّلًا بعد إعادة تشغيل الجهاز.</string>
+    <string name="cartouche_eye_message">ايدك لتوحشك يا نجم 😒</string>
+    <string name="call_helper_desc">Starts an audio call when you tap a favorite. If its Messenger shortcut is unavailable, it searches for the selected name, checks the conversation header, and presses the audio call button. It only runs during your call request.</string>
+</resources>

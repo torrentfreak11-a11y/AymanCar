@@ -1,0 +1,16 @@
+.gradle/
+build/
+app/build/
+local.properties
+.idea/
+*.iml
+captures/
+
+# Personal edition: private data (name, ID number, contacts, home/work, plate, photos). Never publish.
+app/src/personal/
+
+# Large demo video: attach it to a GitHub Release instead
+DriveDash/*.mp4
+
+# Demo tour video (over GitHub's 100 MB file limit): attach it to a GitHub Release instead
+screenshots/*.mp4

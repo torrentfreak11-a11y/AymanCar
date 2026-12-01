@@ -1,0 +1,11 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <permission android:name="com.ayman.carhome.permission.CONTROL_WIFI"
+        android:protectionLevel="signature" />
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+    <uses-permission android:name="android.permission.CHANGE_WIFI_STATE" />
+
+    <application android:label="AymanCar Wi-Fi Control" android:allowBackup="false">
+        <receiver android:name=".WifiToggleReceiver" android:exported="true"
+            android:permission="com.ayman.carhome.permission.CONTROL_WIFI" />
+    </application>
+</manifest>

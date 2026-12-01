@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="480dp" android:height="170dp" android:viewportWidth="240" android:viewportHeight="85">
+    <!-- ground shadow -->
+    <path android:fillColor="#33000000" android:pathData="M20,80 L222,80 Q232,80 222,83 L20,83 Q10,80 20,80 Z" />
+    <!-- body -->
+    <path android:fillColor="#C9CFD8"
+        android:pathData="M8,60 Q8,50 16,47 L42,41 Q60,38 74,37 L96,24 Q106,18 122,18 L150,18 Q166,19 180,30 L190,37 L214,40 Q230,43 232,52 L232,62 Q232,67 226,67 L208,67 A20,20 0 0 0 168,67 L76,67 A20,20 0 0 0 36,67 L14,67 Q8,67 8,60 Z" />
+    <!-- shoulder line -->
+    <path android:strokeColor="#8E96A3" android:strokeWidth="1.2" android:fillColor="#00000000"
+        android:pathData="M14,50 L200,46" />
+    <!-- windows -->
+    <path android:fillColor="#22344A" android:pathData="M82,37 L99,26 Q107,22 120,22 L132,22 L132,37 Z" />
+    <path android:fillColor="#22344A" android:pathData="M137,22 L150,22 Q163,23 175,33 L179,37 L137,37 Z" />
+    <!-- door line -->
+    <path android:strokeColor="#9AA2AE" android:strokeWidth="0.8" android:fillColor="#00000000"
+        android:pathData="M134,38 L134,62" />
+    <!-- head + tail lights -->
+    <path android:fillColor="#9FDCFF" android:pathData="M222,45 L232,48 L231,52 L220,50 Z" />
+    <path android:fillColor="#FF453A" android:pathData="M9,49 L18,47 L18,52 L9,54 Z" />
+    <!-- wheels -->
+    <path android:fillColor="#0E0F12" android:pathData="M42,67 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0 Z" />
+    <path android:fillColor="#0E0F12" android:pathData="M174,67 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0 Z" />
+    <path android:fillColor="#7C8490" android:pathData="M48,67 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0 Z" />
+    <path android:fillColor="#7C8490" android:pathData="M180,67 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0 Z" />
+</vector>

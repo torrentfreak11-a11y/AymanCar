@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Public edition defaults: everything personal is set by each driver in Settings -->
+<resources>
+    <string name="app_name">Drive Dash</string>
+    <string name="def_name">Driver</string>
+    <string name="def_greet">Driver</string>
+    <string name="def_car">MY CAR</string>
+    <string name="def_nick">My Ride</string>
+    <string name="def_home"></string>
+    <string name="def_work"></string>
+    <bool name="has_plate">false</bool>
+    <!-- put your own link here -->
+    <string name="coffee_url">https://buymeacoffee.com/</string>
+</resources>
